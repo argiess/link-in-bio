@@ -1,0 +1,20 @@
+@media (max-width: 600px) {
+	main{
+		width: 100%;
+		padding: 5rem 1.5rem;
+		margin: 0 auto;
+		border-radius: 0;
+	}
+
+	.section img{
+		width: 100%;
+	}
+
+	.socials{
+		gap: 1.5rem;
+	}
+
+	nav{
+		gap: 1.5rem;
+	}
+}
